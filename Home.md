@@ -4,10 +4,7 @@ This post is an idea for building ventilator out of common fuel injected automob
 
 Please note this is just an idea, it should not be used for any medical purpose at this time. The idea is free to use for non-profit purpose and I hope others will join in so we can make a working ventilator one day.
 
-Block Diagram: https://drive.google.com/file/d/1TYcSGk0NwTKdTyavIxzeJmOAy5RGopXv/view?usp=sharing
-
 Components:
-
 1. Air control Valves – 4 Fuel Injectors
 2. Air Supply – Air Compressor
 3. O2 Supply – Compressed O2 from tank
@@ -17,7 +14,7 @@ Components:
 7. Air Flow measurement – Mass airflow sensor with modified diameter to read smaller volumes of air
 8. Control System – Raspberry Pi unless a cars ECU can be modified to support instead (Megasquirt?)
 
-
+Block Diagram: https://drive.google.com/file/d/1TYcSGk0NwTKdTyavIxzeJmOAy5RGopXv/view?usp=sharing
 ![](http://www.windycitybuilders.com/wp-content/uploads/2020/04/CarPartVentilatorDiagram.jpeg)
 
 Next Steps:
