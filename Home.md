@@ -1,3 +1,25 @@
+Can Common Automotive Parts Make a Ventilator?
+
+This post is an idea for building ventilator out of common fuel injected automobile parts. It is believed there are over a billion cars in the world. If ventilators could be made out of common car parts it could enable the rapid construction of ventilators especially in countries not able to manufacture specialty parts in time to ramp production.
+
+Please note this is just an idea, it should not be used for any medical purpose at this time. The idea is free to use for non-profit purpose and I hope others will join in so we can make a working ventilator one day.
+
+Block Diagram: https://drive.google.com/file/d/1TYcSGk0NwTKdTyavIxzeJmOAy5RGopXv/view?usp=sharing
+
+Components:
+
+1. Air control Valves – 4 Fuel Injectors
+2. Air Supply – Air Compressor
+3. O2 Supply – Compressed O2 from tank
+4. O2 Mixing Manifold – Fuel Injection Rail
+5. O2/Air mixture measurement – Heated O2 Sensors? (Not sure this will work)
+6. O2/Air mixture buffer tank – Car tire modified with extra valve
+7. Air Flow measurement – Mass airflow sensor with modified diameter to read smaller volumes of air
+8. Control System – Raspberry Pi unless a cars ECU can be modified to support instead (Megasquirt?)
+
+
+![](http://www.windycitybuilders.com/wp-content/uploads/2020/04/CarPartVentilatorDiagram.jpeg)
+
 Next Steps:
 
 Determine if fuel injectors can generate flow curves for a ventilator
